@@ -4,6 +4,8 @@
 
 Ananas is a cloud-native autonomous software engineering workspace combining GitHub Codespaces, Google Cloud, Continue, NVIDIA Nemotron, OpenRouter, and a local LiteLLM routing layer for low-cost, hardware-independent AI development. It enables agentic coding, refactoring, testing, debugging, and deployment without local GPUs.
 
+**Project portfolio:** [Muhammad Aftab Shaukat](https://aftabshaukat.me/work.html) — applied cloud-native engineering and systems architecture. This is an engineering reference, not a claim of measured production performance.
+
 ## Why Ananas
 
 Ananas separates the **developer workspace** from **AI inference compute**:
